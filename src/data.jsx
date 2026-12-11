@@ -37,7 +37,7 @@ const EXPERIENCE = [
   company: "TMAS Academy",
   type: "Brampton, ON",
   period: "Jun 2025 — Oct 2025",
-  blurb: "Built the quiz feature (100+ students) and streaming chat UI for an AI tutor that explains answers with Manim animations.",
+  blurb: "Built the quiz feature (500+ students) and streaming chat UI for an AI tutor that explains answers with Manim animations.",
 
   tags: ["React", "TypeScript", "Tailwind CSS", "Manim"],
   logo: { type: "img", src: "assets/icons/tmas.png" },
