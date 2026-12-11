@@ -119,20 +119,20 @@ const FEATURED_NAMES = ["Anything Kart", "Tabula", "SnackTrack"];
 
 const BLOG = [
 {
-  title: "How to Detect Paint Defects with Computer Vision",
-  desc: "How to build an automated paint-defect detection system — training a custom RF-DETR model on 12 types of surface imperfections and deploying it in a visual workflow that identifies, labels, and counts defects.",
-  date: "July 10, 2026",
+  title: "How to Build a Parking Lot Monitoring System",
+  desc: "How to build a live parking-space occupancy counter — training an RF-DETR model to classify spots as empty or occupied (97.4% mAP@50) and counting them frame by frame in a Roboflow Workflow.",
+  date: "August 28, 2026",
   tag: "Computer Vision",
-  href: "https://blog.roboflow.com/detect-paint-defects-with-computer-vision/",
-  cover: "assets/blog/paint-defect-detection.jpg"
+  href: "https://roboflow.com/blog/build-a-parking-lot-monitoring-system",
+  cover: "assets/blog/parking-lot-monitoring.webp"
 },
 {
-  title: "Dimensional Defect Inspection with Vision AI",
-  desc: "How to catch parts that fall outside size, spacing, or alignment tolerances — using Google Gemini in a Roboflow Workflow to locate mounting holes and Python to measure center-to-center distances against spec.",
-  date: "July 8, 2026",
+  title: "Production Line Monitoring With Camera AI",
+  desc: "How to inspect bottles on a moving production line at the edge — RF-DETR, ByteTrack, and a line counter on a Roboflow AI1 Camera to flag missing caps and tags and log every failed quality check.",
+  date: "July 27, 2026",
   tag: "Computer Vision",
-  href: "https://blog.roboflow.com/dimensional-defect-inspection-with-vision-ai/",
-  cover: "assets/blog/dimensional-defect-inspection.jpg"
+  href: "https://roboflow.com/blog/production-line-monitoring-camera-ai",
+  cover: "assets/blog/production-line-monitoring.webp"
 },
 {
   title: "Defect Inspection AI: Automating Quality Control",

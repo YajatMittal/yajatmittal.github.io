@@ -414,7 +414,7 @@ function Blog() {
         </div>
         <span className="blog-callout-cta">view all <Icon.ArrowUpRight /></span>
       </a>
-      <div className="blog-list-head">recent posts</div>
+      <div className="blog-list-head">featured posts</div>
       <div className="blog-list">
         {BLOG.map((b) =>
         <a key={b.title} className="blog-card" href={b.href} target="_blank" rel="noreferrer">
