@@ -171,7 +171,7 @@ const BLOG = [
 const LINKS = {
   github: "https://github.com/YajatMittal",
   linkedin: "https://www.linkedin.com/in/yajat-mittal/",
-  email: "mailto:yajat.mittal@uwaterloo.ca",
+  email: "mailto:mittalyajat@gmail.com",
   roboflowBlog: "https://roboflow.com/blog/author/yajat",
   resume: "https://drive.google.com/file/d/19ouDkG2wQFw77IC9h8b9BZ9v6bjJYl47/view?usp=sharing"
 };
