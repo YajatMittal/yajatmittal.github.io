@@ -88,6 +88,14 @@ const PROJECTS = [
   cover: { video: "assets/projects/videos/memoria.mp4", poster: "assets/projects/images/memoria.jpg" }
 },
 {
+  name: "Slate",
+  desc: "A quiet macOS app for logging your day: set goals, time each task as you start it, log breaks, and keep notes, with daily totals for time worked, break time, and goals done. Timers keep running while your Mac sleeps or the app is closed, and everything is saved locally as plain JSON.",
+  tagline: "Minimal macOS day log · SwiftUI",
+  tags: ["Swift", "SwiftUI", "macOS"],
+  href: "https://github.com/YajatMittal/slate",
+  cover: { video: "assets/projects/videos/slate.mp4", poster: "assets/projects/images/slate.jpg" }
+},
+{
   name: "Flappy Fitness",
   desc: "A camera-controlled Flappy Bird where your workout is the controller. MediaPipe pose estimation tracks squats, jumping jacks, and toe touches, streaming reps over SocketIO to drive the bird in real time.",
   tagline: "Pose-controlled Flappy Bird · StarterHacks",
