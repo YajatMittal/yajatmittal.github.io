@@ -116,7 +116,8 @@ function Experience() {
       <SectionHead label="experience" />
       <div className="exp-list">
         {EXPERIENCE.map((e) =>
-        <a key={e.company} className="exp-item" href={e.href} target="_blank" rel="noreferrer">
+        <a key={e.company} className="exp-item" href={e.href} target="_blank" rel="noreferrer" style={{ "--tint": e.logo.tint }}>
+            <span className="exp-glow" aria-hidden="true" />
             <ExpLogo logo={e.logo} />
             <div className="exp-body">
               <div className="exp-role-title">

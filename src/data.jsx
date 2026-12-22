@@ -29,7 +29,7 @@ const EXPERIENCE = [
   blurb: "Writing tutorials on production computer vision — training RF-DETR models (90%+ mAP) and building agentic vision Workflows.",
 
   tags: ["RF-DETR", "SAM 3", "Gemini", "ByteTrack", "Python"],
-  logo: { type: "img", src: "assets/icons/roboflow.png" },
+  logo: { type: "img", src: "assets/icons/roboflow.png", tint: "#8b3dff" },
   href: "https://roboflow.com/blog/author/yajat"
 },
 {
@@ -40,7 +40,7 @@ const EXPERIENCE = [
   blurb: "Built the quiz feature (500+ students) and streaming chat UI for an AI tutor that explains answers with Manim animations.",
 
   tags: ["React", "TypeScript", "Tailwind CSS", "Manim"],
-  logo: { type: "img", src: "assets/icons/tmas.png" },
+  logo: { type: "img", src: "assets/icons/tmas.png", tint: "#d9c900" },
   href: "https://tmasacademy.com/"
 },
 {
@@ -49,7 +49,7 @@ const EXPERIENCE = [
   type: "On-Call",
   period: "Nov 2024 — May 2026",
   blurb: "Organized STEAM competitions and hackathons across Peel, like VEX IQ PDSB 2025.",
-  logo: { type: "img", src: "assets/icons/peel.jpeg", round: true }
+  logo: { type: "img", src: "assets/icons/peel.jpeg", round: true, tint: "#1677e0" }
 }];
 
 
